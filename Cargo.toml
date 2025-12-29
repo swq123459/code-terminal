@@ -7,3 +7,5 @@ edition = "2024"
 anyhow = "1"
 winreg = "0.50"
 
+[build-dependencies]
+winresource = "0.1"
